@@ -61,7 +61,7 @@ function irParaPagamento() {
     fecharCarrinho();
     
     // Exemplo de código Copia e Cola estático
-    const chavePixExemplo = "00020126580014br.gov.bcb.pix0136suachavepixaqui";
+    const chavePixExemplo = "00020126580014br.gov.bcb.pix013610178221236";
     
     // Atualiza o QR Code com base na chave
     document.getElementById('img-qrcode').src = `https://api.qrserver.com/v1/create-qr-code/?data=${chavePixExemplo}`;
